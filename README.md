@@ -2,11 +2,11 @@
 
 This project compares six models for detecting churn intent in Tokopedia user reviews. The results are shown in an interactive Tableau dashboard.
 
-**Live dashboard:** [Tableau Public] (https://public.tableau.com/views/ChurnDashboardFinal-fixed/Dashboard1)
+**Live dashboard:** [Tableau Public](https://public.tableau.com/views/ChurnDashboardFinal-fixed/Dashboard1)
 
-![Dashboard preview(<img width="1339" height="1139" alt="Dashboard 2" src="https://github.com/user-attachments/assets/38955ec1-b09b-4129-84f5-b25a2e1a8352" />
+#Dashboard preview
 <img width="1339" height="1239" alt="Dashboard 1" src="https://github.com/user-attachments/assets/1034649b-2eac-4e6d-b89a-57754b779dfa" />
-)
+<img width="1339" height="1139" alt="Dashboard 2" src="https://github.com/user-attachments/assets/38955ec1-b09b-4129-84f5-b25a2e1a8352" />
 
 ## About the project
 
@@ -49,7 +49,6 @@ Data and code: [doi.org/10.5281/zenodo.22733811](https://doi.org/10.5281/zenodo.
 ## Files in this repository
 
 - `Churn Dashboard Final - fixed.twbx`: the Tableau packaged workbook
-- `dashboard-preview.png`: a screenshot of the dashboard
 
 ## Author
 
