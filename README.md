@@ -4,7 +4,7 @@ This project compares six models for detecting churn intent in Tokopedia user re
 
 **Live dashboard:** [Tableau Public](https://public.tableau.com/views/ChurnDashboardFinal-fixed/Dashboard1)
 
-#Dashboard preview
+## Dashboard preview
 <img width="1339" height="1239" alt="Dashboard 1" src="https://github.com/user-attachments/assets/1034649b-2eac-4e6d-b89a-57754b779dfa" />
 <img width="1339" height="1139" alt="Dashboard 2" src="https://github.com/user-attachments/assets/38955ec1-b09b-4129-84f5-b25a2e1a8352" />
 
