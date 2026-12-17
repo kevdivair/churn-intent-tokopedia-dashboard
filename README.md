@@ -2,11 +2,11 @@
 
 This project compares six models for detecting churn intent in Tokopedia user reviews. The results are shown in an interactive Tableau dashboard.
 
-**Live dashboard:** [Tableau Public](https://public.tableau.com/views/ChurnDashboardFinal-fixed/Dashboard1)
+**Live dashboard:** [Tableau Public](https://public.tableau.com/views/ChurnIntentDashboard/Dashboard2)
 
 ## Dashboard preview
-<img width="1339" height="1239" alt="Dashboard 1" src="https://github.com/user-attachments/assets/1034649b-2eac-4e6d-b89a-57754b779dfa" />
-<img width="1339" height="1139" alt="Dashboard 2" src="https://github.com/user-attachments/assets/38955ec1-b09b-4129-84f5-b25a2e1a8352" />
+<img width="1339" height="1239" alt="Churn_Dashboard1" src="https://github.com/user-attachments/assets/b1784640-4adb-4fb6-af25-e60c39c192bc" />
+<img width="1339" height="1139" alt="Churn_Dashboard2" src="https://github.com/user-attachments/assets/66647539-311b-481d-b0f2-fa7d8ef14077" />
 
 ## About the project
 
@@ -36,6 +36,12 @@ On the test set, IndoBERT found 117 of the 143 churn reviews, with 49 false posi
 - F1-score with 95% bootstrap intervals (1,000 resamples of the 143 churn cases)
 - Data pipeline funnel and class balance
 
+## Key findings
+
+1. **IndoBERT is the best model for detecting churn intent in Tokopedia user reviews** (F1 0.76, recall 0.82, 117 of 143 churn reviews caught).
+2. **Shipping delay is the most frequent single complaint** (71 reviews, 9.9%), followed by system-cancelled orders (58 reviews, 8.1%). This can serve as feedback for the e-commerce app to improve its operational services as part of a customer retention strategy.
+3. **Operational issues outweigh pricing issues** among churn-intent reviews (29.9% vs. 14.8%).
+
 ## Tools
 
 Python for data preparation and modeling, Excel for the dashboard data, and Tableau Public for the visualization.
@@ -48,7 +54,7 @@ Data and code: [doi.org/10.5281/zenodo.22733811](https://doi.org/10.5281/zenodo.
 
 ## Files in this repository
 
-- `Churn Dashboard Final - fixed.twbx`: the Tableau packaged workbook
+- `Churn Intent Dashboard.twbx`: the Tableau packaged workbook
 
 ## Author
 
